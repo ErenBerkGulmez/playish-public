@@ -1,0 +1,2 @@
+# RNNoise model: never convert line endings
+*.rnnn binary

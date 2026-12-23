@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+# Binaries, builds and large files
+bin/
+src-tauri/bin/
+src-tauri/target/
+target/
+recordings/
+*.mp4
+*.exe
+*.pdb
+*.dll
+dist/
+dist-ssr/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Google OAuth istemcisi (derlemede uygulamaya gömülür; git'e eklenmez)
+src-tauri/google_oauth.json
